@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cctv央视网_央视网官方资讯平台_央视网节目与新闻直播</title>
+<meta name="description" content="cctv央视网是中央广播电视总台旗下综合视听平台，聚合央视新闻、综艺、体育、纪录频道节目与直播，提供权威资讯与多终端观看服务。">
+<meta name="keywords" content="cctv央视网,央视网,央视新闻,央视节目,央视直播">
+<meta name="theme-color" content="#0b3d91">
+<link rel="canonical" href="https://www.cctv.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "cctv央视网",
+  "url": "https://www.cctv.com/",
+  "description": "cctv央视网是中央广播电视总台旗下综合视听平台，聚合央视新闻、综艺、体育、纪录频道节目与直播。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "cctv央视网",
+    "url": "https://www.cctv.com/"
+  }
+}
+</script>
+<style>
+  :root{
+    --blue:#0b3d91;
+    --blue-soft:#1a5bc4;
+    --red:#c8102e;
+    --ink:#16233a;
+    --ink-2:#46536b;
+    --line:#dbe3f0;
+    --bg:#f4f7fc;
+    --card:#ffffff;
+    --gold:#c99a2e;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(11,61,145,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--blue);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--red);text-decoration:underline;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h1{font-size:clamp(1.6rem,3.4vw,2.5rem);}
+  h2{font-size:clamp(1.3rem,2.4vw,1.85rem);}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99;}
+
+  /* 顶栏 */
+  .topbar{background:var(--blue);color:#dce7fb;font-size:.85rem;}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;flex-wrap:wrap;}
+  .topbar nav a{color:#dce7fb;margin-right:.9rem;}
+  .topbar nav a:hover{color:#fff;}
+  header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;color:var(--blue);text-decoration:none;letter-spacing:.5px;}
+  .logo:hover{text-decoration:none;color:var(--blue);}
+  .logo .mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--blue-soft));color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;letter-spacing:-.5px;box-shadow:var(--shadow);}
+  .logo .mark i{font-style:normal;background:var(--red);padding:0 3px;border-radius:3px;margin-left:1px;}
+  nav.main{display:flex;gap:.35rem;flex-wrap:wrap;}
+  nav.main a{padding:.45rem .7rem;border-radius:8px;color:var(--ink-2);font-size:.95rem;font-weight:500;}
+  nav.main a:hover,nav.main a:focus-visible{background:#e8eefb;color:var(--blue);text-decoration:none;}
+  .tools{display:flex;gap:.5rem;align-items:center;}
+  .search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem;background:#fff;}
+  .search-box input{border:0;outline:none;width:9.5rem;font-size:.9rem;background:transparent;color:var(--ink);}
+  .search-box button{border:0;background:var(--blue);color:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.85rem;cursor:pointer;}
+  .search-box button:hover{background:var(--red);}
+  .burger{display:none;border:1px solid var(--line);background:#fff;border-radius:9px;padding:.4rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--blue);}
+
+  /* Hero */
+  .hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(115deg,#082a68 0%,#0b3d91 45%,#164fae 100%);}
+  .hero::after{content:"";position:absolute;inset:0;background:
+    radial-gradient(circle at 82% 18%,rgba(200,16,46,.35),transparent 42%),
+    radial-gradient(circle at 12% 88%,rgba(201,154,46,.28),transparent 46%);pointer-events:none;}
+  .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:3rem 0 3.4rem;}
+  .hero .badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;font-size:.8rem;padding:.25rem .85rem;margin-bottom:1rem;letter-spacing:.5px;}
+  .hero p{color:#d8e3f8;max-width:38rem;}
+  .hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18);}
+  .hero-img img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem;}
+  .btn{display:inline-block;border-radius:999px;padding:.65rem 1.4rem;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;}
+  .btn-primary{background:var(--red);color:#fff;}
+  .btn-primary:hover{background:#a50d26;color:#fff;text-decoration:none;}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;}
+
+  /* 数据条 */
+  .stats{background:#fff;border-bottom:1px solid var(--line);}
+  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;}
+  .stat{text-align:center;border-right:1px solid var(--line);}
+  .stat:last-child{border-right:0;}
+  .stat b{display:block;font-size:1.5rem;color:var(--blue);}
+  .stat span{font-size:.85rem;color:var(--ink-2);}
+
+  section{padding:3rem 0;}
+  .sec-head{margin-bottom:1.6rem;}
+  .sec-head .kicker{color:var(--red);font-weight:700;font-size:.85rem;letter-spacing:1px;}
+  .sec-head h2{margin-top:.25rem;}
+  .sec-head p{color:var(--ink-2);max-width:52rem;margin:0;}
+
+  /* 资讯筛选 */
+  .filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);}
+  .chip:hover{border-color:var(--blue-soft);color:var(--blue);}
+  .chip.active{background:var(--blue);color:#fff;border-color:var(--blue);}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;box-shadow:0 2px 6px rgba(22,35,58,.04);}
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+  .card .tag{font-size:.75rem;color:var(--red);font-weight:700;letter-spacing:.5px;margin-bottom:.35rem;}
+  .card h3{margin-bottom:.4rem;font-size:1.05rem;}
+  .card p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem;}
+  .card .meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#7b879b;gap:.5rem;}
+  .like{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);display:inline-flex;gap:.3rem;align-items:center;}
+  .like:hover{border-color:var(--red);color:var(--red);}
+  .like.on{background:#fdecef;border-color:var(--red);color:var(--red);font-weight:600;}
+  .empty{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+  /* 栏目（频道） */
+  .channels{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .grid-ch{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+  .ch{border:1px solid var(--line);border-radius:12px;padding:1.1rem;background:linear-gradient(180deg,#f7faff,#fff);transition:border-color .2s,transform .2s;}
+  .ch:hover{border-color:var(--blue-soft);transform:translateY(-3px);}
+  .ch .num{font-size:.75rem;font-weight:800;color:#fff;background:var(--blue);border-radius:6px;display:inline-block;padding:1px 7px;margin-bottom:.5rem;}
+  .ch h3{font-size:1rem;margin-bottom:.3rem;}
+  .ch p{font-size:.85rem;color:var(--ink-2);margin:0;}
+
+  /* 精选节目 */
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+  .program{display:grid;grid-template-columns:150px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:box-shadow .25s;}
+  .program:hover{box-shadow:var(--shadow);}
+  .program img{border-radius:10px;aspect-ratio:1/1;object-fit:cover;}
+  .program h3{margin-bottom:.3rem;font-size:1.02rem;}
+  .program p{font-size:.87rem;color:var(--ink-2);margin-bottom:.5rem;}
+  .program .row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;}
+
+  /* 直播表 */
+  .schedule{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-size:.92rem;}
+  .schedule th,.schedule td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+  .schedule th{background:#eef3fc;color:var(--blue);font-size:.85rem;letter-spacing:.5px;}
+  .schedule tr:last-child td{border-bottom:0;}
+  .schedule tr:hover td{background:#f7faff;}
+  .live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:.4rem;animation:pulse 1.6s infinite;}
+  @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.35;}}
+
+  /* 关于 */
+  .about{background:linear-gradient(180deg,#eef3fc,#f4f7fc);}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+  .about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+  .fact-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+  .fact-list li{padding-left:1.5rem;position:relative;color:var(--ink-2);font-size:.95rem;}
+  .fact-list li::before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:800;}
+
+  /* FAQ */
+  .faq{max-width:52rem;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+  .faq-q{width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+  .faq-q:hover{color:var(--blue);}
+  .faq-q .ic{color:var(--blue);transition:transform .25s;}
+  .faq-item.open .faq-q .ic{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+  .faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem;}
+  .faq-a p{font-size:.92rem;color:var(--ink-2);margin:.3rem 0 0;}
+
+  /* CTA */
+  .cta{background:linear-gradient(115deg,#0b3d91,#164fae);color:#fff;}
+  .cta .wrap{display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;}
+  .cta h2{color:#fff;}
+  .cta p{color:#d8e3f8;margin:0;}
+  .cta .hero-actions{margin:0;}
+
+  footer{background:#0a2554;color:#c3d2ee;font-size:.9rem;}
+  footer .wrap{padding:2.6rem 0 1.2rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+  footer a{color:#c3d2ee;}
+  footer a:hover{color:#fff;}
+  .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9db0d6;}
+
+  /* 回到顶部 & Toast */
+  #top{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--blue);color:#fff;font-size:1.15rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s;box-shadow:var(--shadow);z-index:60;}
+  #top.show{opacity:1;pointer-events:auto;}
+  #top:hover{background:var(--red);}
+  .toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;}
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;padding:2.4rem 0;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .grid-ch{grid-template-columns:repeat(2,1fr);}
+    .about-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .stats .wrap{grid-template-columns:repeat(2,1fr);}
+    .stat:nth-child(2){border-right:0;}
+  }
+  @media (max-width:768px){
+    nav.main{display:none;width:100%;flex-direction:column;padding-top:.5rem;}
+    nav.main.open{display:flex;}
+    .bar{flex-wrap:wrap;}
+    .burger{display:inline-block;}
+    .tools{order:3;}
+    .search-box input{width:7rem;}
+    .grid-3,.grid-2,.grid-ch{grid-template-columns:1fr;}
+    .program{grid-template-columns:110px 1fr;}
+    .cta .wrap{grid-template-columns:1fr;}
+    .sec-head h2{font-size:1.25rem;}
+    .topbar nav{display:none;}
+    .foot-grid{grid-template-columns:1fr;}
+    .stat{padding:.4rem 0;}
+    .schedule th,.schedule td{padding:.6rem .55rem;font-size:.84rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>中央广播电视总台 · cctv央视网 综合视听平台</span>
+    <nav aria-label="辅助导航">
+      <a href="#news">新闻资讯</a>
+      <a href="#channels">频道栏目</a>
+      <a href="#programs">精选节目</a>
+      <a href="#live">直播时间表</a>
+    </nav>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top-anchor" aria-label="cctv央视网首页">
+      <span class="mark" aria-hidden="true">央视<i>网</i></span>
+      cctv央视网
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#hero">首页</a>
+      <a href="#news">资讯</a>
+      <a href="#channels">频道</a>
+      <a href="#programs">节目</a>
+      <a href="#live">直播</a>
+      <a href="#about">关于</a>
+      <a href="#faq">问答</a>
+    </nav>
+    <div class="tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索资讯标题" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top-anchor"></span>
+
+  <!-- Hero -->
+  <section class="hero" id="hero" style="padding:0;">
+    <div class="wrap">
+      <div>
+        <span class="badge">权威资讯 · 全景视听 · 多端同看</span>
+        <h1>cctv央视网：权威内容与全媒体视听的综合平台</h1>
+        <p>cctv央视网依托中央广播电视总台的采编资源，将时政新闻、财经观察、文化综艺、体育赛事与纪实影像汇聚于同一入口。打开央视网，即可在手机、平板、电视与电脑之间接续观看，随时回看错过的节目，追踪正在发生的新闻现场。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#live">查看今日直播</a>
+          <a class="btn btn-ghost" href="#news">浏览最新资讯</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=70" alt="cctv央视网新闻演播室与多屏编辑工作场景" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b>40+</b><span>央视频道与数字频道</span></div>
+      <div class="stat"><b>24h</b><span>新闻资讯持续更新</span></div>
+      <div class="stat"><b>3000+</b><span>可回看节目库存</span></div>
+      <div class="stat"><b>多终端</b><span>网页与客户端同步</span></div>
+    </div>
+  </div>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">NEWS · 资讯</div>
+        <h2>今日要闻与深度观察</h2>
+        <p>围绕时政、经济、科技、文化、民生与体育六大方向，cctv央视网以快讯、图解与视频评论多种形态呈现。以下内容按主题筛选，点击标签可快速聚焦你关心的话题。</p>
+      </div>
+      <div class="filters" role="group" aria-label="资讯主题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="时政">时政</button>
+        <button class="chip" data-filter="经济">经济</button>
+        <button class="chip" data-filter="科技">科技</button>
+        <button class="chip" data-filter="文化">文化</button>
+        <button class="chip" data-filter="民生">民生</button>
+        <button class="chip" data-filter="体育">体育</button>
+      </div>
+      <div class="grid-3" id="newsGrid">
+        <article class="card" data-cat="时政">
+          <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=700&q=70" alt="cctv央视网时政新闻现场报道画面" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="tag">时政</div>
+            <h3>重要会议报道：央视网多语种同步直播</h3>
+            <p>cctv央视网以中文、英文双语信号同步推送会议现场，配套文字实录与要点图解，方便观众在移动端快速掌握核心信息。</p>
+            <div class="meta"><span>12 月 3 日 · 央视网</span><button class="like" data-count="1286">♥ <span>1286</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="经济">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=700&q=70" alt="cctv央视网财经节目解读市场走势" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="tag">经济</div>
+            <h3>财经观察：消费市场回暖的结构性亮点</h3>
+            <p>节目邀请研究员走进演播室，用数据看板拆解零售、文旅与制造业订单变化，为观众梳理年末经济运行的脉络。</p>
+            <div class="meta"><span>12 月 3 日 · 财经频道</span><button class="like" data-count="964">♥ <span>964</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="科技">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="cctv央视网科技专题展示芯片与智能设备" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="tag">科技</div>
+            <h3>科技前沿：智能制造产线的一线走访</h3>
+            <p>记者深入产业园记录自动化产线的运转节奏，探讨工业软件与人才培养如何支撑制造业升级，配合实景短视频播出。</p>
+            <div class="meta"><span>12 月 2 日 · 科教频道</span><button class="like" data-count="731">♥ <span>731</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="文化">
+          <img src="https://images.unsplash.com/photo-1578926288207-a90a5366759d?auto=format&fit=crop&w=700&q=70" alt="cctv央视网文化节目记录传统舞台演出" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="tag">文化</div>
+            <h3>文化访谈：让传统艺术走进年轻观众</h3>
+            <p>从舞美数字化到短视频二次传播，本期节目梳理传统戏曲与民乐在青年群体中的新表达，呈现传承人的创作日常。</p>
+            <div class="meta"><span>12 月 2 日 · 文艺节目中心</span><button class="like" data-count="1508">♥ <span>1508</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="民生">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="cctv央视网民生报道关注城市公共交通" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="tag">民生</div>
+            <h3>民生记录：城市公共交通的冬季保障</h3>
+            <p>记者跟随检修班组夜巡地铁与公交场站，记录供暖季到来前设备维护、运力调度与乘客服务的具体安排。</p>
+            <div class="meta"><span>12 月 1 日 · 地方记者站</span><button class="like" data-count="612">♥ <span>612</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="体育">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=70" alt="cctv央视网体育赛事直播现场观众席" width="700" height="438" loading="lazy">
+          <div class="body">
+            <div class="tag">体育</div>
+            <h3>赛事前瞻：冬季项目国家队封闭集训</h3>
+            <p>cctv央视网体育频道带来训练基地探营，采访教练组与运动员，梳理新赛季备战节奏与重点项目名单。</p>
+            <div class="meta"><span>12 月 1 日 · 体育频道</span><button class="like" data-count="2077">♥ <span>2077</span></button></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyTip">没有匹配的资讯，换个关键词试试，例如「经济」「体育」。</div>
+    </div>
+  </section>
+
+  <!-- 频道 -->
+  <section class="channels" id="channels">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">CHANNELS · 频道</div>
+        <h2>央视频道矩阵，一站直达</h2>
+        <p>从综合频道到专业频道，cctv央视网按频道归类呈现节目单与回看入口，帮助观众按兴趣快速找到内容。</p>
+      </div>
+      <div class="grid-ch">
+        <div class="ch"><span class="num">01</span><h3>综合频道</h3><p>新闻联播、晚间剧场与大型晚会首播，重大报道的第一落点。</p></div>
+        <div class="ch"><span class="num">02</span><h3>新闻频道</h3><p>整点新闻、现场连线与深度调查，全天候滚动更新。</p></div>
+        <div class="ch"><span class="num">03</span><h3>财经频道</h3><p>市场行情、产业观察与企业家访谈，解读经济信号。</p></div>
+        <div class="ch"><span class="num">04</span><h3>综艺频道</h3><p>文艺演出、音乐节目与季播综艺，兼顾经典与新生。</p></div>
+        <div class="ch"><span class="num">05</span><h3>体育频道</h3><p>赛事直播、赛后复盘与训练探营，覆盖多项运动。</p></div>
+        <div class="ch"><span class="num">06</span><h3>纪录频道</h3><p>自然、人文与历史长片，以影像保存时代细节。</p></div>
+        <div class="ch"><span class="num">07</span><h3>科教频道</h3><p>科普实验、科学访谈与教育话题，回应公众好奇。</p></div>
+        <div class="ch"><span class="num">08</span><h3>少儿频道</h3><p>动画、益智与亲子内容，陪伴家庭观看时光。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 节目 -->
+  <section id="programs">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">PROGRAMS · 精选节目</div>
+        <h2>本周值得回看的内容</h2>
+        <p>编辑部从近期节目中挑选出四档风格不同的作品，既有严肃访谈，也有轻松纪录，均可通过 cctv央视网节目页回看。</p>
+      </div>
+      <div class="grid-2">
+        <article class="program">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=400&q=70" alt="cctv央视网访谈节目演播室录制" width="400" height="400" loading="lazy">
+          <div>
+            <h3>面对面·年终对话</h3>
+            <p>与不同行业从业者面对面，谈选择、谈坚持，也谈这一年留下的具体细节。</p>
+            <div class="row"><span class="chip" style="cursor:default">访谈</span><span style="font-size:.8rem;color:#7b879b">时长 45 分钟</span></div>
+          </div>
+        </article>
+        <article class="program">
+          <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=70" alt="cctv央视网纪录片展示自然山川航拍" width="400" height="400" loading="lazy">
+          <div>
+            <h3>山河纪行·冬</h3>
+            <p>跟随摄制组走进冬季的高原与河谷，记录冰雪之下的生活与迁徙。</p>
+            <div class="row"><span class="chip" style="cursor:default">纪录</span><span style="font-size:.8rem;color:#7b879b">共 6 集</span></div>
+          </div>
+        </article>
+        <article class="program">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=400&q=70" alt="cctv央视网综艺舞台灯光与观众互动" width="400" height="400" loading="lazy">
+          <div>
+            <h3>舞台新声</h3>
+            <p>青年音乐人与传统乐手同台合作，用新的编曲方式演绎熟悉的旋律。</p>
+            <div class="row"><span class="chip" style="cursor:default">综艺</span><span style="font-size:.8rem;color:#7b879b">每周五更新</span></div>
+          </div>
+        </article>
+        <article class="program">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=400&q=70" alt="cctv央视网体育栏目赛场精彩瞬间" width="400" height="400" loading="lazy">
+          <div>
+            <h3>赛场回望</h3>
+            <p>用慢镜头和战术板复盘关键回合，解说与嘉宾合作拆解比赛走势。</p>
+            <div class="row"><span class="chip" style="cursor:default">体育</span><span style="font-size:.8rem;color:#7b879b">赛后 30 分钟上线</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 直播 -->
+  <section id="live" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">LIVE · 直播</div>
+        <h2>今日直播时间表</h2>
+        <p>下方为 cctv央视网当日重点直播安排，时间为北京时间，节目可能因现场情况微调，具体以播出为准。</p>
+      </div>
+      <table class="schedule">
+        <thead>
+          <tr><th scope="col">时间</th><th scope="col">频道</th><th scope="col">节目名称</th><th scope="col">状态</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>09:00</td><td>新闻频道</td><td>新闻直播间·上午场</td><td><span class="live-dot"></span>进行中</td></tr>
+          <tr><td>12:00</td><td>综合频道</td><td>午间新闻</td><td>即将开始</td></tr>
+          <tr><td>15:30</td><td>财经频道</td><td>市场分析会</td><td>预约</td></tr>
+          <tr><td>19:00</td><td>综合频道</td><td>新闻联播</td><td>预约</td></tr>
+          <tr><td>20:00</td><td>体育频道</td><td>冬季项目热身赛</td><td>预约</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="sec-head">
+          <div class="kicker">ABOUT · 关于</div>
+          <h2>cctv央视网的内容逻辑</h2>
+        </div>
+        <p>cctv央视网以“新闻立站、内容为王”为基本思路，把电视端的权威报道与网络端的即时表达结合起来：重大事件保留完整信号与实录，日常资讯则用图文、短视频和图解降低理解成本。</p>
+        <p>在内容组织上，央视网坚持频道化与专题化并行。频道解决“看什么”的问题，专题解决“怎么看得更明白”的问题。观众既可以在频道页按时间浏览，也可以在专题页顺着时间线回看事件始末。</p>
+        <ul class="fact-list">
+          <li>多语种对外传播，重要报道同步上线双语版本</li>
+          <li>节目支持回看与分段播放，方便碎片时间观看</li>
+          <li>专题页整合图文、视频与数据，形成完整脉络</li>
+          <li>内容分级审核，保障信息准确与来源可追溯</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=70" alt="cctv央视网内容编辑团队协作审看节目素材" width="800" height="600" loading="lazy">
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ · 常见问题</div>
+        <h2>关于观看与使用的问答</h2>
+        <p>整理观众在 cctv央视网使用过程中最常提出的几个问题，点击可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">cctv央视网的节目可以回看多久？<span class="ic">+</span></button>
+          <div class="faq-a"><p>大部分新闻与综艺节目提供近期回看，重要专题与纪录片会长期保留在节目页。具体可回看时长以各节目页面标注为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上看直播需要额外安装软件吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>无需额外安装，使用手机浏览器打开 cctv央视网即可观看网页直播；如需更稳定体验，可使用官方客户端，两者账号互通。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到某个频道的节目单？<span class="ic">+</span></button>
+          <div class="faq-a"><p>进入频道栏目后选择对应频道，即可查看当日节目单与近期回看列表，页面顶部支持按日期切换。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索结果为什么有时没有视频？<span class="ic">+</span></button>
+          <div class="faq-a"><p>部分节目以图文或音频形式发布，搜索结果会同时包含多种内容类型，可结合时间与频道进一步筛选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到播放卡顿可以怎么处理？<span class="ic">+</span></button>
+          <div class="faq-a"><p>建议切换清晰度或刷新页面，检查网络连接；直播高峰时段可稍后回看，节目结束后通常会自动生成回放。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="join">
+    <div class="wrap">
+      <div>
+        <h2>订阅 cctv央视网内容提醒</h2>
+        <p>选择你关心的主题，第一时间收到重点报道与节目上线提示；也可以复制本页链接分享给家人朋友。</p>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-primary" id="shareBtn">分享页面</button>
+        <button class="btn btn-ghost" id="copyBtn">复制链接</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>cctv央视网</h3>
+        <p style="margin:0;color:#9db0d6;">权威资讯与全媒体视听的综合平台，聚合新闻、综艺、体育、纪录与科教内容，提供多终端观看与回看服务。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#news">新闻资讯</a></li>
+          <li><a href="#channels">频道栏目</a></li>
+          <li><a href="#programs">精选节目</a></li>
+          <li><a href="#live">直播时间表</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门频道</h3>
+        <ul>
+          <li><a href="#channels">新闻频道</a></li>
+          <li><a href="#channels">财经频道</a></li>
+          <li><a href="#channels">体育频道</a></li>
+          <li><a href="#channels">纪录频道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#join">订阅提醒</a></li>
+          <li><a href="#top-anchor">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 cctv央视网 · 内容示例页面，所有信息以官方播出为准</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger'),nav=document.getElementById('mainNav');
+  if(burger&&nav){
+    burger.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+      burger.textContent=open?'✕':'☰';
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        if(window.innerWidth<=768){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.textContent='☰';}
+      });
+    });
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tTimer);tTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10)||0;
+      var on=btn.classList.toggle('on');
+      span.textContent=on?n+1:(n-1);
+      btn.setAttribute('aria-pressed',on?'true':'false');
+    });
+  });
+
+  /* 资讯筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip[data-filter]');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#newsGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var activeCat='all',keyword='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var title=(card.querySelector('h3')||{}).textContent||'';
+      var text=card.textContent||'';
+      var catOk=(activeCat==='all'||cat===activeCat);
+      var kwOk=(keyword===''||text.indexOf(keyword)>-1);
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      activeCat=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchBtn&&searchInput){
+    searchBtn.addEventListener('click',function(){
+      keyword=searchInput.value.trim();
+      applyFilter();
+      if(keyword)showToast('已按「'+keyword+'」筛选资讯');
+    });
+    searchInput.addEventListener('keydown',function(e){
+      if(e.key==='Enter'){e.preventDefault();searchBtn.click();}
+    });
+    searchInput.addEventListener('input',function(){
+      if(searchInput.value.trim()===''){keyword='';applyFilter();}
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      function done(){showToast('链接已复制到剪贴板');}
+      function fail(){showToast('复制失败，请手动复制地址栏链接');}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          try{legacyCopy(url);done();}catch(e){fail();}
+        });
+      }else{
+        try{legacyCopy(url);done();}catch(e){fail();}
+      }
+    });
+  }
+  function legacyCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    document.execCommand('copy');document.body.removeChild(ta);
+  }
+
+  /* 分享 */
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      var data={title:document.title,text:'cctv央视网 · 权威资讯与全媒体视听',url:window.location.href};
+      if(navigator.share){
+        navigator.share(data).then(function(){showToast('已打开系统分享');}).catch(function(){});
+      }else{
+        showToast('可复制链接后分享给好友');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('top');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
